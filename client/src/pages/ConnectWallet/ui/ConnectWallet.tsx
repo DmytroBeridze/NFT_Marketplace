@@ -64,7 +64,6 @@ const ConnectWallet = () => {
       icon: 'walletConnect-icon',
       link: 'https://walletconnect.com/',
       connectWallet: connectWalletConnect,
-      // connectWallet: async () => console.log('WalletConnect'),
     },
     {
       name: 'Coinbase',

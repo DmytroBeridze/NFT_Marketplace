@@ -34,7 +34,6 @@ export const ButtonWithIcon = ({
   type,
   disabled,
   dataTestid,
-
   iconName,
 
   // icon = 'rocket-icon',

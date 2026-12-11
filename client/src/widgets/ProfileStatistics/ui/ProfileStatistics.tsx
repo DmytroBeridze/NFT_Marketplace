@@ -31,7 +31,7 @@ export const ProfileStatistics = ({
 }: ProfileStatisticsProps) => {
   const nftSold = nfts?.filter((elem) => elem.sold);
 
-  const { t, i18n } = useTranslation('dashboard');
+  const { t } = useTranslation('dashboard');
 
   const { translateVariables } = useTranslate<Statistics>({
     translateKey: 'statistics',

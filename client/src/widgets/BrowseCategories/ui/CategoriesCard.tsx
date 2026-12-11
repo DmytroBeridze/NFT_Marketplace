@@ -23,11 +23,13 @@ const CategoriesCard = ({ name }: CategoriesCardType) => {
       {/* -------image */}
       <div className="max-h-[240px]  overflow-hidden relative">
         <Image alt={name} src={categoriesImg[name]} className="blur-xs" />
+
         <Icon
           name={categoriesIcon[name]}
-          // size={100}
           className="categoriesCardIconResponsive fill-none absolute top-0 
-          left-0 right-0 bottom-0 m-auto text-primary-text-color"
+          left-0 right-0 bottom-0 m-auto text-white"
+          // className="categoriesCardIconResponsive fill-none absolute top-0
+          // left-0 right-0 bottom-0 m-auto text-primary-text-color"
         />
       </div>
       {/* <img /> */}

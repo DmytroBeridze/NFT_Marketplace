@@ -106,7 +106,7 @@ export const NftMediaUpload = ({
     if (arrow) {
       arrow.style.stroke = 'orange';
     }
-  }, []);
+  }, [handleRemovePreviev, uploadRef]);
 
   // ----------------------GSAP media
 
@@ -195,7 +195,8 @@ export const NftMediaUpload = ({
         <Icon
           name="hands-icon"
           // className="static-text-purple-color opacity-90 w-[200px] h-[200px] "
-          className="static-text-purple-color opacity-90 w-[200px] h-[200px] max-[900px]:w-[100px] max-[900px]:h-[100px]"
+          className="static-text-purple-color opacity-90 w-[200px] h-[200px]
+           max-[900px]:w-[100px] max-[900px]:h-[100px]"
         />
       </div>
 

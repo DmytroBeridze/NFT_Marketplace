@@ -12,7 +12,6 @@ export const authApi = createApi({
     baseUrl: import.meta.env.VITE_API_URL || 'http://localhost:3002/api',
   }),
   endpoints: (builder) => ({
-    // register
     register: builder.mutation<IRegisterResponse, RegisterRequest>({
       query: (body) => ({
         url: '/auth/register',

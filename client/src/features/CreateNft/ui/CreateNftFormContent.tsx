@@ -32,13 +32,15 @@ import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { AnimatedRocket } from './AnimatedRocket';
+import { useUploadImage } from '../../../shared/lib/uploadImage';
+
 gsap.registerPlugin(ScrollTrigger);
 
 type CreateNftFormContentType = { userId: string };
 
 export const CreateNftFormContent = ({ userId }: CreateNftFormContentType) => {
   const { data: collectionData } = useGetCollectionQuery(userId);
-
+  const { saveImgToDb } = useUploadImage();
   // -------------------------reset preview state
   const [isUploadSuccess, setIsUploadSuccess] = useState(false);
 
@@ -94,15 +96,15 @@ export const CreateNftFormContent = ({ userId }: CreateNftFormContentType) => {
   const currentSourceCollections = getCurrencyOptions(currencyRates);
 
   // ----------------------save Img ToDb
-  const saveImgToDb = async (file: File, name: string) => {
-    if (!file) return;
-    const formdata = new FormData();
+  // const saveImgToDb = async (file: File, name: string) => {
+  //   if (!file) return;
+  //   const formdata = new FormData();
 
-    formdata.append('image', file);
-    formdata.append('name', name);
+  //   formdata.append('image', file);
+  //   formdata.append('name', name);
 
-    return await uploadFile(formdata).unwrap();
-  };
+  //   return await uploadFile(formdata).unwrap();
+  // };
 
   // ----------------------GSAP description
   const descriptionRef = useRef<HTMLDivElement>(null);

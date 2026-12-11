@@ -35,11 +35,12 @@ export const ProtectedRoute = () => {
     }
   }, [token, isError, user, isLoading, isFetching, navigate]);
 
-  if (isLoading || isFetching || isError || !user)
+  // if (isLoading || isFetching || isError || !user)
+  if (isLoading || isError || !user)
     return (
       // <div className=" flex items-center justify-center bg-primary-background-color ">
       // <div className=" flex items-center justify-center bg-primary-background-color ">
-      <div className="h-screen flex items-center justify-center bg-primary-background-color ">
+      <div className="h-screen flex items-center justify-center bg-primary-background-color">
         {/* <Spinner className=" static-text-purple-color" /> */}
       </div>
     );

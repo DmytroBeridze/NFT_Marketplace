@@ -16,6 +16,7 @@ import { subscribeApi } from '../../features/SubscribeByEmail/model/index';
 import { subscribeFollowersApi } from '../../entities/subscribe/model';
 import { currencyApi } from '../../shared/model/index';
 import { salesConfigApi } from '../../entities/sales-config/model/index';
+import { editProfilenApi } from '../../pages/EditProfile/model/EditProfileApi';
 
 // ------Testing middleware
 const testMiddleware: Middleware = () => (next) => (action: any) => {
@@ -43,6 +44,7 @@ export const store = configureStore({
     [currencyApi.reducerPath]: currencyApi.reducer,
     [collectionApi.reducerPath]: collectionApi.reducer,
     [salesConfigApi.reducerPath]: salesConfigApi.reducer,
+    [editProfilenApi.reducerPath]: editProfilenApi.reducer,
   },
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware()
@@ -59,7 +61,8 @@ export const store = configureStore({
       .concat(subscribeFollowersApi.middleware)
       .concat(currencyApi.middleware)
       .concat(collectionApi.middleware)
-      .concat(salesConfigApi.middleware),
+      .concat(salesConfigApi.middleware)
+      .concat(editProfilenApi.middleware),
 
   // .prepend(testMiddleware),
 });

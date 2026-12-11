@@ -15,7 +15,7 @@ import { ProtectedRoute } from '../../shared/routes';
 import AuthorizationPage from '../../pages/AuthorizationPage/AuthorizationPage';
 import { NotFoundPage } from '../../pages/NotFoundPage';
 import { CreateNftPage } from '../../pages/CreateNftPage';
-import { EditProfile } from '../../pages/EditProfile/EditProfile';
+import { EditProfile } from '../../pages/EditProfile/ui';
 
 const router = createBrowserRouter([
   {

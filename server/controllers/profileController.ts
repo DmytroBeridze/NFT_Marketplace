@@ -5,27 +5,27 @@ import { IRequest } from "../types/types.js";
 import { handleControllerError } from "../utils/handleControllerError.js";
 import Nft from "../models/Nft.js";
 import bcrypt from "bcryptjs";
+
 // --------------------------------🧩-change profile
 
 export const changeProfile = async (req: IRequest, res: Response) => {
   try {
     const {
-      bio,
-      socialLinks,
+      userName,
       userMail,
       userPass,
       currentPassword,
-      userName,
+      bio,
       avatar,
       coverImage,
+      socialLinks,
     } = req.body;
-    // const { userId } = req.params;
 
     const updateData: Partial<IUser> = {};
 
     //-------- --Name
 
-    if (userName !== undefined) {
+    if (userName) {
       if (typeof userName !== "string" || !userName.trim()) {
         return res.status(400).json({ message: "invalidName" });
       }
@@ -33,22 +33,38 @@ export const changeProfile = async (req: IRequest, res: Response) => {
     }
 
     //-------- --Avatar
-    if (avatar !== undefined) {
-      if (typeof avatar !== "string" || !avatar.trim()) {
+    if (Object.prototype.hasOwnProperty.call(req.body, "avatar")) {
+      if (typeof avatar !== "string") {
         return res.status(400).json({ message: "invalidAvatarLink" });
       }
       updateData.avatar = avatar.trim();
     }
+
+    // if (avatar) {
+    //   if (typeof avatar !== "string" || !avatar.trim()) {
+    //     return res.status(400).json({ message: "invalidAvatarLink" });
+    //   }
+    //   updateData.avatar = avatar.trim();
+    // } else updateData.avatar = "";
+
     //-------- --СoverImage
-    if (coverImage !== undefined) {
-      if (typeof coverImage !== "string" || !coverImage.trim()) {
+
+    if (Object.prototype.hasOwnProperty.call(req.body, "coverImage")) {
+      if (typeof coverImage !== "string") {
         return res.status(400).json({ message: "invalidCoverImage" });
       }
       updateData.coverImage = coverImage.trim();
     }
 
+    // if (coverImage) {
+    //   if (typeof coverImage !== "string" || !coverImage.trim()) {
+    //     return res.status(400).json({ message: "invalidCoverImage" });
+    //   }
+    //   updateData.coverImage = coverImage.trim();
+    // }
+
     //-------- --Bio
-    if (bio !== undefined) {
+    if (bio) {
       if (typeof bio !== "string") {
         return res.status(400).json({ message: "invalidBio" });
       }
@@ -69,7 +85,7 @@ export const changeProfile = async (req: IRequest, res: Response) => {
 
     // ---------Email
 
-    if (userMail !== undefined) {
+    if (userMail) {
       if (typeof userMail !== "string" || !userMail.trim()) {
         return res.status(400).json({ message: "invalide mail" });
       }
@@ -88,7 +104,7 @@ export const changeProfile = async (req: IRequest, res: Response) => {
 
     // --------------Password
 
-    if (userPass !== undefined) {
+    if (userPass) {
       const user = await User.findById(req.userId);
 
       if (!user) {
@@ -108,7 +124,7 @@ export const changeProfile = async (req: IRequest, res: Response) => {
         return res.status(400).json({ message: "incorrectCurrentPassword" });
       }
 
-      if (typeof userPass !== "string" || userPass.length < 8) {
+      if (typeof userPass !== "string" || userPass.length < 6) {
         return res.status(400).json({ message: "invalidPassword" });
       }
       updateData.password = await bcrypt.hash(userPass, 10);

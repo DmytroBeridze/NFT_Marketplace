@@ -48,7 +48,6 @@ export const FormikInput = ({
   const { translateVariables } = useTranslate({
     translateKey: error ? `modal.errors.${error}` : '',
   });
-  // const { translateVariables } = useTranslate({ translateKey: error ?? '' });
 
   return (
     <Input
@@ -69,8 +68,6 @@ export const FormikInput = ({
       label={label}
       labelClass={labelClass}
       disabled={disabled}
-
-      // value={value}
     />
   );
 };

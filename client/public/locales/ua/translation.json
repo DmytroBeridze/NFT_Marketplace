@@ -27,7 +27,9 @@
       "passwordsMustMatch": "Паролі мають співпадати",
       "invalidEmail": "Невірний email",
       "greaterThan-0": "Має бути більше ніж 0",
-      "onlyLatin": "Тільки латинські літери"
+      "onlyLatin": "Тільки латинські літери",
+      "invalidWebsite": "Невірний вебсайт",
+      "passwordMustBeDifferent": "Пароль має відрізнятися"
     },
     "placeholders": {
       "userName": "Ім'я",

@@ -9,9 +9,13 @@ gsap.registerPlugin(ScrollTrigger);
 
 type UploadFieldProps = {
   isSubmitting: boolean;
+  dirty?: boolean;
 };
 
-export const UploadField = ({ isSubmitting }: UploadFieldProps) => {
+export const UploadField = ({
+  isSubmitting,
+  dirty = true,
+}: UploadFieldProps) => {
   const { t } = useTranslation('dashboard');
 
   // ----------------------GSAP
@@ -29,7 +33,7 @@ export const UploadField = ({ isSubmitting }: UploadFieldProps) => {
         duration: 0.5,
         opacity: 0,
         stagger: 0.15,
-        y: 100,
+        y: 80,
         ease: 'power2.out',
       });
     },
@@ -45,7 +49,7 @@ export const UploadField = ({ isSubmitting }: UploadFieldProps) => {
            max-[1200px]:col-span-2 max-[1200px]:!rounded-xl
            ${isSubmitting ? 'opacity-40' : 'opacity-100'}`}
         iconName="upload-cloud"
-        disabled={isSubmitting}
+        disabled={isSubmitting || !dirty}
       >
         <Text
           Element="span"

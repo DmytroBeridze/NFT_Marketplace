@@ -12,6 +12,23 @@
     "clickToUpload": "Click to upload"
   },
   "titles": {
+    "social": "Social media",
+    "addLink": "+ Add another link",
+    "linkPlaceholder": "Enter a social media or website link",
+    "tellAboutYourself": "Tell us about yourself",
+    "changeCover": "Change Cover",
+    "coverImage": "Cover Image",
+    "avatar": "Avatar",
+    "changeAvatar": "Change Avatar",
+    "currentPassword": "Current Password",
+    "currentPasswordPlaceholder": "Enter your current password",
+    "newPassword": "New Password",
+    "newPasswordPlaceholder": "Enter your new password",
+
+    "userName": "Name",
+    "userNamePlaceholder": "Enter your display name",
+    "email": "Email",
+    "emailPlaceholder": "Enter your email",
     "bio": "Bio",
     "links": "Links",
     "create": "Create NFT",

@@ -11,6 +11,7 @@ import { IRequest, IRole } from "../types/types.js";
 
 export const checkAuth = (req: IRequest, res: Response, next: NextFunction) => {
   const token = (req.headers.authorization || "").replace("Bearer ", "");
+
   if (token) {
     try {
       const JWT_SECRET = getEnvVar("JWT_SECRET");

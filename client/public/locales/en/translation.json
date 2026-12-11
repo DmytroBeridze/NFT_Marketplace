@@ -27,7 +27,9 @@
       "passwordsMustMatch": "Passwords Must Match",
       "invalidEmail": "Invalid email",
       "greaterThan-0": "Must be greater than 0",
-      "onlyLatin": "Only Latin letters"
+      "onlyLatin": "Only Latin letters",
+      "invalidWebsite": "Invalid Website",
+      "passwordMustBeDifferent": "Password Must Be Different"
     },
     "placeholders": {
       "userName": "User name",

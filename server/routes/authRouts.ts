@@ -13,7 +13,7 @@ router.post(
   [
     check("userName", "usernameIsRequired").notEmpty(),
     check("userPass", "passwordLength").isLength({
-      min: 8,
+      min: 6,
     }),
     checkValidation,
   ],

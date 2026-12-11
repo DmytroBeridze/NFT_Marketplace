@@ -34,6 +34,7 @@ const buttonStyles = {
 } as const;
 
 type LoginFormProps = { variant?: 'page' | 'modal' };
+
 export const SignUpForm = ({ variant = 'modal' }: LoginFormProps) => {
   const { t } = useTranslation();
   const { passVisible, togglePasswordVisibility } = usePasswordVisibility();

@@ -20,7 +20,6 @@ import { useToggleOverlay } from '../../../shared/ui/molecules/Overlay';
 import { useTimeoutAction } from '../../../shared/lib/hooks';
 import { Button } from '../../../shared/ui/atoms';
 import { useCallback } from 'react';
-import { useGetMeQuery } from '../../../entities/user/model';
 
 const formStyles = {
   page: 'gap-3',

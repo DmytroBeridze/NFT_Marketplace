@@ -1,3 +1,4 @@
+import type { MouseEvent } from 'react';
 import type { IconName } from '../../../lib/icons';
 
 export interface IconProps {
@@ -6,6 +7,6 @@ export interface IconProps {
   className?: string;
   style?: React.CSSProperties;
   fill?: string | undefined;
-  onClick?: () => void;
+  onClick?: (e: MouseEvent<SVGSVGElement>) => void;
   height?: number;
 }
