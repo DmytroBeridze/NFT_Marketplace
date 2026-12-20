@@ -75,7 +75,9 @@ export const Input = ({
 
         <div className="h-5">
           {meta.error && meta.touched && (
-            <div className="text-red-500">{meta.error}</div>
+            <div data-testid="error-message" className="text-red-500">
+              {meta.error}
+            </div>
           )}
         </div>
       </div>

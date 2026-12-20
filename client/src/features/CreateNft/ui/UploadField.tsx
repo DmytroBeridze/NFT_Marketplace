@@ -33,7 +33,7 @@ export const UploadField = ({
         duration: 0.5,
         opacity: 0,
         stagger: 0.15,
-        y: 80,
+        y: 60,
         ease: 'power2.out',
       });
     },
@@ -44,6 +44,7 @@ export const UploadField = ({
     <div ref={uploadRef} className="col-span-2 max-[900px]:col-span-1">
       <ButtonWithIcon
         dataTestid="upload-nft-button"
+        aria="submit"
         type="submit"
         className={`px-12 py-5 w-full flex items-center justify-center static-text-white-color
            max-[1200px]:col-span-2 max-[1200px]:!rounded-xl

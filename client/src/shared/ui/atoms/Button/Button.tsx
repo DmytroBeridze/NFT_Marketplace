@@ -9,6 +9,7 @@ interface IButtonProps {
   radius?: 'sm' | 'md' | 'lg' | 'xl' | 'responsive';
   disabled?: boolean;
   dataTestid?: string;
+  aria: string;
 }
 
 const variantClasses = {
@@ -24,6 +25,7 @@ const variantClasses = {
 const baseClass = 'cursor-pointer';
 
 export const Button = ({
+  aria,
   dataTestid,
 
   type = 'button',
@@ -36,6 +38,7 @@ export const Button = ({
 }: IButtonProps) => {
   return (
     <button
+      aria-label={aria}
       data-testid={dataTestid}
       type={type}
       onClick={onClick}

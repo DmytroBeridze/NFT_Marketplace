@@ -10,6 +10,7 @@ import { Bio } from './Bio';
 import { UserInfo } from './UserInfo';
 import { Social } from './Social';
 import { toast } from 'sonner';
+import { useResponsiveValue } from '../../../shared/lib/hooks';
 
 const SignupSchema = Yup.object().shape({
   userName: Yup.string().min(3, 'tooShort'),
@@ -79,6 +80,11 @@ export const EditProfileForm = ({
   const [updateProfile] = useSetProfileMutation();
   const { t } = useTranslation('dashboard');
   const { saveImgToDb } = useUploadImage();
+
+  const { responsiveValue } = useResponsiveValue(
+    [{ minWidth: 1000, value: false }],
+    true,
+  );
 
   return (
     <section
@@ -181,7 +187,7 @@ export const EditProfileForm = ({
             await refetch();
 
             // ------------------success pop-up alert
-            toast.success(t('modal.serverMessages.data.nftAdded'), {
+            toast.success(t('messages.profileUpdated'), {
               className: '!bg-[var(--text-success-color)]',
             });
           } catch (error) {
@@ -194,7 +200,7 @@ export const EditProfileForm = ({
             }
 
             // ------------------error pop-up alert
-            toast.error(t('modal.serverMessages.error.failedToCreateNft'), {
+            toast.error(t('messages.failedToUpdate'), {
               className: '!bg-[var(--text-error-color)]',
             });
           }
@@ -214,6 +220,8 @@ export const EditProfileForm = ({
         }) => {
           return (
             <form
+              aria-label="Edit profile"
+              // data-testid="editProfileform"
               onSubmit={handleSubmit}
               className="flex  flex-col justify-between  gap-5 "
             >
@@ -232,7 +240,8 @@ export const EditProfileForm = ({
                   />
 
                   {/* -----------------user info small screen */}
-                  <UserInfo desctop={false} />
+                  {responsiveValue && <UserInfo />}
+                  {/* <UserInfo /> */}
 
                   {/* -----------------------bio */}
                   <Bio
@@ -245,7 +254,8 @@ export const EditProfileForm = ({
                 </div>
 
                 {/* -----------------user info desctop */}
-                <UserInfo desctop={true} />
+                {!responsiveValue && <UserInfo />}
+                {/* <UserInfo /> */}
               </div>
 
               {/* -------------------social */}

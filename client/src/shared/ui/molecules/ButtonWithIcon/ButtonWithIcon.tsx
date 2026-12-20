@@ -4,6 +4,7 @@ import { Button, Icon, Text } from '../../atoms';
 import type { TextSecondaryProps } from '../../atoms/Text/Text.types';
 
 interface ButtonWithIconProps extends TextSecondaryProps {
+  aria: string;
   className?: string;
   // children?: string;
   radius?: 'sm' | 'md' | 'lg' | 'xl' | 'responsive';
@@ -21,6 +22,7 @@ interface ButtonWithIconProps extends TextSecondaryProps {
 }
 
 export const ButtonWithIcon = ({
+  aria,
   className,
   radius,
   children,
@@ -58,6 +60,7 @@ export const ButtonWithIcon = ({
 
   return (
     <Button
+      aria={aria}
       dataTestid={dataTestid}
       className={`flex  ${className ?? ''}`}
       radius={radius}

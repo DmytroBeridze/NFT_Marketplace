@@ -24,7 +24,6 @@
     "currentPasswordPlaceholder": "Enter your current password",
     "newPassword": "New Password",
     "newPasswordPlaceholder": "Enter your new password",
-
     "userName": "Name",
     "userNamePlaceholder": "Enter your display name",
     "email": "Email",
@@ -69,5 +68,9 @@
     "Fantasy": "Fantasy",
     "Sports": "Sports",
     "Virtual Worlds": "Virtual Worlds"
+  },
+  "messages": {
+    "profileUpdated": "Profile updated successfully!",
+    "failedToUpdate": "Failed to update profile. Please try again."
   }
 }
