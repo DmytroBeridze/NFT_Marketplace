@@ -32,7 +32,8 @@
 } */
 
 :root {
-  --primary-background: #f5f5f5; /* Мягкий светлый фон */
+  --primary-background: #e0e0e0; /* Мягкий светлый фон */
+  /* --primary-background: #f5f5f5;  */
   --secondary-background: #ffffff; /* Поверхности: карточки, модалки */
   --burger-background: #763fbf;
   --skeleton-background: #e1e0e0;

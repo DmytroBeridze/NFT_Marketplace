@@ -65,7 +65,9 @@ export const Bio = ({
       </div>
 
       {error && touched ? (
-        <div className="text-red-500">{t(`modal.errors.${error}`)}</div>
+        <div role="alert" className="text-red-500">
+          {t(`modal.errors.${error}`)}
+        </div>
       ) : null}
     </section>
   );
