@@ -4,7 +4,7 @@ import { Button, Icon, Text } from '../../atoms';
 import type { TextSecondaryProps } from '../../atoms/Text/Text.types';
 
 interface ButtonWithIconProps extends TextSecondaryProps {
-  aria: string;
+  aria?: string;
   className?: string;
   // children?: string;
   radius?: 'sm' | 'md' | 'lg' | 'xl' | 'responsive';

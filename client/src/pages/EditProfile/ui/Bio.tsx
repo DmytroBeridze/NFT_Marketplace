@@ -43,6 +43,7 @@ export const Bio = ({
   );
 
   const { t } = useTranslation('dashboard');
+  const { t: tTranslation } = useTranslation('translation');
   return (
     <section ref={bioRef}>
       <div>
@@ -66,7 +67,7 @@ export const Bio = ({
 
       {error && touched ? (
         <div role="alert" className="text-red-500">
-          {t(`modal.errors.${error}`)}
+          {tTranslation(`modal.errors.${error}`)}
         </div>
       ) : null}
     </section>

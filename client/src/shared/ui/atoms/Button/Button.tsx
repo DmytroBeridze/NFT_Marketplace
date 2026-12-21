@@ -9,7 +9,7 @@ interface IButtonProps {
   radius?: 'sm' | 'md' | 'lg' | 'xl' | 'responsive';
   disabled?: boolean;
   dataTestid?: string;
-  aria: string;
+  aria?: string;
 }
 
 const variantClasses = {

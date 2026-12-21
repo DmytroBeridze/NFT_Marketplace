@@ -191,7 +191,8 @@ export const ProfileStatistics = ({
               variant="secondary"
               iconName="gallery-icon"
               className="py-[18px] max-[834px]:py-[20px] px-10 items-center w-full"
-              textClassName="text-inversive-text-color text-base leading-[normal] "
+              textClassName="text-inversive-text-color text-base leading-[normal]"
+              onClick={() => navigate('createNewGsllery')}
             >
               {t('buttons.createGallery')}
             </ButtonWithIcon>

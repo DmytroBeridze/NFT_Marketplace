@@ -1,5 +1,5 @@
 import { expect, test, describe, vi, beforeEach } from 'vitest';
-import { render, screen, waitFor } from '@testing-library/react';
+import { render, screen } from '@testing-library/react';
 import { EditProfileForm } from './EditProfileForm';
 import { Provider } from 'react-redux';
 import { store } from '../../../app/store';

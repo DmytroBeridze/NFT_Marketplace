@@ -82,51 +82,5 @@ export const Input = ({
         </div>
       </div>
     </div>
-
-    // <div className={wrapperClass}>
-    //   {label && (
-    //     <label htmlFor={id} className={labelClass}>
-    //       {label}
-    //     </label>
-    //   )}
-
-    //   <div // для розтягування інпута на всю ширину
-    //     className="basis-0 grow shrink  "
-    //   >
-    //     {/* для вирівнювання іконок відносно інпута */}
-    //     <div className="relative flex ">
-    //       {leftIcon && (
-    //         <span className="absolute top-1/2 -translate-y-1/2 left-[16px]">
-    //           {leftIcon}
-    //         </span>
-    //       )}
-    //       <input
-    //         {...field}
-    //         // style={{ fontSize: '16px', fontFamily: 'system-ui' }}
-    //         id={id}
-    //         type={type}
-    //         placeholder={placeholder}
-    //         className={`placeholder:text-base font-sans  ${className}  ${meta.error && meta.touched ? '!border-red-500 !border' : ''} `}
-    //         accept={accept}
-    //         autoComplete={autoComplete}
-    //         disabled={disabled}
-    //         data-testid={dataTestid}
-    //       />
-    //       {rightIcon && (
-    //         <span
-    //           onClick={onRightIconClick}
-    //           className="absolute top-1/2 -translate-y-1/2 right-[16px]"
-    //         >
-    //           {rightIcon}
-    //         </span>
-    //       )}
-    //     </div>
-    //     <div className="h-5 ">
-    //       {meta.error && meta.touched && (
-    //         <div className="text-red-500">{meta.error}</div>
-    //       )}
-    //     </div>
-    //   </div>
-    // </div>
   );
 };
